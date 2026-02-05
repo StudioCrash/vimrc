@@ -1,5 +1,5 @@
 " ########  plugin stuff under this line  ########
-" intall instructions are here: https://github.com/junegunn/vim-plug
+" install instructions are here: https://github.com/junegunn/vim-plug
 call plug#begin()
 
 " The default plugin directory will be as follows:
